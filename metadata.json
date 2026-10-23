@@ -1,0 +1,8 @@
+{
+  "name": "Tuneora - AI Music Recognition",
+  "description": "Identify songs and recognize music online from audio files, videos, YouTube, TikTok links, and live microphone capture.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
